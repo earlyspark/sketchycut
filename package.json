@@ -44,7 +44,7 @@
   "dependencies": {
     "@react-three/drei": "10.7.7",
     "@react-three/fiber": "9.6.1",
-    "@upstash/redis": "1.38.0",
+    "@upstash/redis": "1.41.1",
     "clipper2-ts": "2.0.1-18",
     "earcut": "3.2.3",
     "fflate": "0.8.3",
